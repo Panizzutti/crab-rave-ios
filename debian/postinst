@@ -1,0 +1,5 @@
+#!/var/jb/bin/sh
+set -e
+killall -9 Preferences 2>/dev/null || true
+echo "[CrabRaveOS] Installed! Add 'Crab Rave' in Settings -> Control Center, or run 'crab on|off|mute|corner'."
+exit 0

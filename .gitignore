@@ -1,0 +1,6 @@
+.DS_Store
+build/
+sdks/
+*.o
+*.tmp
+.ssh/

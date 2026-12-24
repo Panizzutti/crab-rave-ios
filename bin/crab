@@ -1,0 +1,27 @@
+#!/var/jb/bin/sh
+# Live CLI controller for CrabRaveOS SpringBoard Tweak
+CMD="${1:-toggle}"
+case "$CMD" in
+  on|start)
+    rm -f /var/mobile/Library/Preferences/com.giorgio.crabrave.disabled
+    notifyutil -p com.giorgio.crabrave.on
+    echo "[CrabRaveOS] Crab + Music ON"
+    ;;
+  off|stop)
+    echo 1 > /var/mobile/Library/Preferences/com.giorgio.crabrave.disabled
+    notifyutil -p com.giorgio.crabrave.off
+    echo "[CrabRaveOS] Crab + Music OFF"
+    ;;
+  mute)
+    notifyutil -p com.giorgio.crabrave.mute
+    echo "[CrabRaveOS] Toggled Music Mute"
+    ;;
+  corner)
+    notifyutil -p com.giorgio.crabrave.corner
+    echo "[CrabRaveOS] Aimed crab directly at screen corner!"
+    ;;
+  toggle|*)
+    notifyutil -p com.giorgio.crabrave.toggle
+    echo "[CrabRaveOS] Toggled CrabRaveOS"
+    ;;
+esac

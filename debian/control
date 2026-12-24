@@ -1,0 +1,10 @@
+Package: com.panizzutti.crabraveos
+Name: CrabRaveOS
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: System-wide DVD-bouncing Crab Rave overlay & 8-bit chiptune for SpringBoard, with a native Control Center toggle and zero-resource idle mode.
+Maintainer: Giorgio Panizzutti
+Author: Giorgio Panizzutti
+Section: Tweaks
+Depends: ellekit | mobilesubstrate, com.opa334.ccsupport
+Depiction: https://github.com/Panizzutti/crab-rave-ios
